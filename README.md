@@ -1,3 +1,5 @@
+
+
 ## FLAME2SMPLX
 
 A tools to estimate SMPL-X parameters (with T pose) from FLAME meshes (or FLAME parameters), which is used in [MeGA](https://github.com/conallwang/MeGA/tree/master). The project is modified based on the official [SMPL-X repo](https://github.com/vchoutas/smplx).
@@ -55,7 +57,7 @@ cd /path/to/flame2smplx
 
 ##### What if you only have the FLAME parameters?
 
-If you don't have the FLAME meshes, you can use [./scripts/gen_flame_obj.sh](./scripts/gen_flame_obj.sh) to generate the FLAME meshes from the parameters.
+If you don't have the FLAME meshes, you can use [./scripts/gen_flame_obj.sh](./scripts/gen_flame_obj.sh) to generate the FLAME meshes from the parameters. By default, the script saves the generated OBJ files to `./data/example_obj`.
 
 > Note that some modifications on the [./tools/gen_flame/gen_oriflame.py](./tools/gen_flame/gen_oriflame.py) may be required to make the script work well.
 
